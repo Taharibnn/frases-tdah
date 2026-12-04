@@ -1,0 +1,36 @@
+n_001  Estatuto da Pessoa com Autismo deve ser votado na Câmara em 8 de dezembro
+n_002  Câmara aprova política nacional de atenção a pessoas com TDAH e outros transtornos do neurodesenvolvimento
+n_003  Nova NR-1 obriga empresas a prevenir riscos psicossociais no trabalho
+n_004  Enem 2026 terá atendimento especializado para TOC, ansiedade e TDAH
+n_005  Lei garante a toda criança e adolescente acesso a programas de saúde mental no SUS
+n_006  ECA Digital entra em vigor para proteger crianças e adolescentes nas redes
+n_007  Brasil está abaixo da média mundial em saúde mental, mostra relatório
+n_008  Diagnóstico de autismo pode demorar até 4 anos no Brasil, diz estudo
+n_009  STF derruba restrição a benefício para autistas nível 1 na compra de carro
+n_010  Novo estudo estima mais de 1,1 milhão de pessoas com autismo no Brasil
+n_011  Estudo mostra diferença no cérebro de crianças autistas ao reconhecer rostos
+n_012  Cientistas encontram ligação entre genes associados ao autismo
+n_013  Pesquisas novas mostram como o TDAH afeta mente e corpo ao longo da vida
+n_014  Federação Mundial de TDAH atualiza consenso internacional com 252 novas afirmações
+n_015  Quem recebe diagnóstico de TDAH hoje se parece mais com a população geral, diz estudo
+n_016  Clínica na Suécia reavalia diagnósticos de TDAH e autismo e gera polêmica
+n_017  Revisão de 2026 não encontra perda de eficácia dos remédios para TDAH com o tempo
+n_018  Robbie Williams revela diagnóstico de autismo aos 52 anos
+n_019  Famosos que falam abertamente sobre TDAH e autismo ajudam a quebrar o estigma
+n_020  Bruno Gagliasso fala sobre como TDAH e dislexia afetam seu trabalho como ator
+n_021  Estudo com 92 países: só 14,7% dos jovens de 18 a 25 anos não tinham sinais de ansiedade ou depressão
+n_022  Mais de 15,6 milhões de jovens brasileiros têm algum transtorno mental, aponta estudo
+n_023  Estudo nos EUA: reduzir o uso de redes sociais melhorou ansiedade e depressão em jovens
+n_024  Comissão aprova informação clara sobre atendimento a pessoas com autismo no SUS
+n_025  Pesquisa identifica cerca de 300 mil idosos com autismo no Brasil
+n_026  Trump liga paracetamol ao autismo, mas OMS diz que as evidências são inconsistentes
+n_027  CDC: 1 em cada 31 crianças de 8 anos nos EUA tem diagnóstico de autismo
+n_028  Simone Biles revelou ter TDAH: se medicar não é motivo de vergonha
+n_029  Elon Musk revela síndrome de Asperger no Saturday Night Live
+n_030  Lei obriga escolas a acompanhar alunos com dislexia e TDAH
+n_031  Cirurgião-geral dos EUA pede aviso nas redes sociais sobre riscos à saúde mental dos jovens
+n_032  Censo 2022: 2,4 milhões de brasileiros declararam ter diagnóstico de autismo
+n_033  Lei sancionada incentiva o diagnóstico de autismo em adultos e idosos
+n_034  OMS: mais de 1 bilhão de pessoas vivem com transtornos mentais no mundo
+n_035  Sociedade de Neurologia Infantil atualiza recomendações para diagnosticar autismo
+n_036  Cacau Protásio, Sabrina Sato e Tom Holland falam abertamente sobre TDAH
